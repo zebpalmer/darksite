@@ -64,7 +64,7 @@ export const groups: Record<string, string[]> = {
 	],
 	Content: ['Avatar', 'EntityCard'],
 	// Optional: for products whose content is images and video.
-	Media: ['Card', 'Carousel', 'JustifiedGrid', 'Lightbox'],
+	Media: ['Card', 'Carousel', 'ImageViewer', 'JustifiedGrid', 'Lightbox'],
 	Layout: ['ActionBar', 'Grid', 'PageHeader', 'SectionHeader', 'Pane', 'WorkView', 'FullBleed'],
 	Shell: ['AppShell', 'NavRail', 'SideNav', 'TabBar', 'TopBar', 'TopNav']
 };

@@ -48,6 +48,7 @@ const props: Record<string, Record<string, unknown>> = {
 		value: {}
 	},
 	HelpTip: { text: 'A note' },
+	ImageViewer: { src: '/img/1.png', alt: 'Sample 1', preload: ['/img/2.png'] },
 	Input: { value: 'x' },
 	KeyCap: { keys: 'shift+enter' },
 	LoadMore: { shown: 50, total: 295, onLoadMore: () => {} },

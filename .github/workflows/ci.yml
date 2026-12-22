@@ -79,7 +79,7 @@ jobs:
         run: |
           tarball=$(npm pack --silent | tail -n 1)
           test -f "$tarball"
-          tar -tzf "$tarball" | grep -q '^package/dist/index.js$'
+          tar -tzf "$tarball" | grep '^package/dist/index.js$' >/dev/null
           npx publint
           echo "tarball=$tarball" >> "$GITHUB_OUTPUT"
 

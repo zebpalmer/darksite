@@ -57,6 +57,12 @@ export { default as ScaleBadge } from './components/ScaleBadge.svelte';
 export { default as ScalePicker } from './components/ScalePicker.svelte';
 export { default as Carousel } from './components/Carousel.svelte';
 export { default as Lightbox } from './components/Lightbox.svelte';
+export {
+	default as ImageViewer,
+	IMAGE_FITS,
+	nextFit,
+	type ImageFit
+} from './components/ImageViewer.svelte';
 export { default as KeyLegend } from './components/KeyLegend.svelte';
 export { default as ListRow } from './components/ListRow.svelte';
 export { default as Rating } from './components/Rating.svelte';

@@ -6,6 +6,14 @@ All notable changes to darksite are recorded here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `ImageViewer`: one large image inside the page, beside the controls that act on it. Three fits
+  (`contain`, `width`, `actual`) that stay when `src` changes; a click moves to the next fit toward
+  the point clicked. `src`, `alt`, `fit` (bindable), `label`, `controls`, `preload`, `empty`, an
+  `info` snippet, `onfit`, `onload` and `onerror`. `nextFit` and `IMAGE_FITS` are exported for a
+  page's own hotkey.
+
 ## [0.27.0] — 2026-11-12
 
 ### Added

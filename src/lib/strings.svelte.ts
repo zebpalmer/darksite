@@ -131,6 +131,11 @@ const DEFAULTS = {
 	nextImage: 'Next image',
 	imageUnavailable: 'Image unavailable',
 	loadingImage: 'Loading image',
+	noImage: 'No image',
+	imageFit: 'Image size',
+	fitContain: 'Fit',
+	fitWidth: 'Width',
+	fitActual: '100%',
 	loadingMore: 'Loading more',
 
 	// Timeline and menus

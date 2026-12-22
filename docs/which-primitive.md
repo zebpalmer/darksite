@@ -90,6 +90,7 @@ Pick from this table before reaching for anything new. Every row is a decision a
 | Show a stop on an app's own ordered scale | `ScaleBadge` + `defineScale` | Priority, confidence, a level. Its own colors, never severity's; unknown is dashed. |
 | Pick a stop on an app's own ordered scale | `ScalePicker` + `defineScale` | Up to nine stops plus unknown; folds to balanced rows. |
 | A preview row of media, several to a page | `Carousel` | One tab stop, ← / → between tiles; tile width follows Grid density. Link "See all" to a `Grid` page. |
+| Judge one large image beside its controls | `ImageViewer` | In the page: fit, full width or 100%, kept from image to image. The page owns which image and the hotkeys. |
 | View images full screen | `Lightbox` | From a `JustifiedGrid` or `Grid`. ← / →, zoom, swipe; focus returns to the thumbnail. |
 | A view's hotkeys, listed | `KeyLegend` in a `Popover` | Drawn from the same binding table the handler uses (`buildHotkeyMap`); `?` opens it by convention. |
 | One record per line in a narrow pane or picker | `ListRow` in a `<ul>` | Leading, title, meta, trailing; 40 / 32 dense / 44 touch. Compared in columns → `Table`; people as an index → `EntityCard`. |
