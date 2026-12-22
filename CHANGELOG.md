@@ -6,6 +6,8 @@ All notable changes to darksite are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.28.0] — 2026-12-22
+
 ### Added
 
 - `ImageViewer`: one large image inside the page, beside the controls that act on it. Three fits
