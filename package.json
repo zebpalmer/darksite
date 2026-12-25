@@ -58,12 +58,12 @@
 		"svelte": "^5.29.0"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-static": "^4.0.0",
-		"@sveltejs/kit": "^3.0.1",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.1.1",
 		"@sveltejs/package": "^3.0.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@testing-library/svelte": "^5.4.2",
-		"@vitest/browser-playwright": "5.0.4",
+		"@vitest/browser-playwright": "5.0.5",
 		"jsdom": "^30.1.2",
 		"playwright": "1.64.1",
 		"prettier": "^3.9.10",
@@ -73,7 +73,7 @@
 		"svelte-check": "^4.7.6",
 		"typescript": "^6.0.3",
 		"vite": "^8.4.4",
-		"vitest": "^5.0.4"
+		"vitest": "^5.0.5"
 	},
 	"dependencies": {
 		"@floating-ui/dom": "^1.8.0",
